@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Netflix Clone</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+}
+
+/* NAVBAR */
+.navbar {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10;
+}
+
+.logo {
+    color: #e50914;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.signin-btn {
+    background: #e50914;
+    color: #fff;
+    padding: 8px 18px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 100vh;
+    background: url("https://assets.nflxext.com/ffe/siteui/vlv3/7e2f0c2c-7f65-4c63-bc90-9a962f8d315b/6d92e0b1-7a8e-4a7f-bbd2-3ef2c7f5eae4/IN-en-20240115-popsignuptwoweeks-perspective_alpha_website_large.jpg") no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    top: 0;
+    left: 0;
+}
+
+.hero-content {
+    position: relative;
+    max-width: 800px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    margin-bottom: 20px;
+}
+
+.email-box {
+    display: flex;
+    justify-content: center;
+}
+
+.email-box input {
+    padding: 12px;
+    width: 60%;
+    border: none;
+    outline: none;
+}
+
+.email-box button {
+    padding: 12px 20px;
+    background: #e50914;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* SECTIONS */
+.section {
+    padding: 60px 10%;
+    border-top: 8px solid #222;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.section-text {
+    flex: 1;
+    min-width: 300px;
+}
+
+.section-text h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.section-text p {
+    font-size: 20px;
+}
+
+.section-img {
+    flex: 1;
+    min-width: 300px;
+}
+
+.section-img img {
+    width: 100%;
+}
+
+/* FAQ */
+.faq {
+    padding: 60px 10%;
+    border-top: 8px solid #222;
+}
+
+.faq h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.faq-item {
+    background: #303030;
+    padding: 20px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+/* FOOTER */
+.footer {
+    border-top: 8px solid #222;
+    padding: 40px 10%;
+    color: #757575;
+}
+
+.footer-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.footer-links a {
+    color: #757575;
+    text-decoration: none;
+    font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="logo">NETFLIX</div>
+    <a href="#" class="signin-btn">Sign In</a>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+    <div class="hero-content">
+        <h1>Unlimited movies, TV shows and more</h1>
+        <h2>Watch anywhere. Cancel anytime.</h2>
+        <p>Ready to watch? Enter your email to create or restart your membership.</p>
+        <div class="email-box">
+            <input type="email" placeholder="Email address">
+            <button>Get Started ></button>
+        </div>
+    </div>
+</div>
+
+<!-- SECTION 1 -->
+<div class="section">
+    <div class="section-text">
+        <h1>Enjoy on your TV</h1>
+        <p>Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray players and more.</p>
+    </div>
+    <div class="section-img">
+        <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/tv.png">
+    </div>
+</div>
+
+<!-- SECTION 2 -->
+<div class="section">
+    <div class="section-img">
+        <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/mobile-0819.jpg">
+    </div>
+    <div class="section-text">
+        <h1>Download your shows to watch offline</h1>
+        <p>Save your favourites easily and always have something to watch.</p>
+    </div>
+</div>
+
+<!-- FAQ -->
+<div class="faq">
+    <h1>Frequently Asked Questions</h1>
+    <div class="faq-item">What is Netflix?</div>
+    <div class="faq-item">How much does Netflix cost?</div>
+    <div class="faq-item">Where can I watch?</div>
+    <div class="faq-item">How do I cancel?</div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    <p>Questions? Call 000-800-040-1843</p>
+    <div class="footer-links">
+        <a href="#">FAQ</a>
+        <a href="#">Help Center</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Privacy</a>
+        <a href="#">Cookie Preferences</a>
+        <a href="#">Corporate Information</a>
+    </div>
+    <p style="margin-top:20px;">Netflix India</p>
+</div>
+
+</body>
+</html>
